@@ -1,0 +1,13 @@
+{
+  "schema": "tn-mix-eval-code-index-v2",
+  "training_index_sha256": "e077fe23bf3a0b6fe840a59af8bd766fcdc4eebf9110720dbe74bfa86de580b3",
+  "freeze_sha256": "8dacb8fc3f6e69652e13e81167c7d99b6c549a07fff7b485f4421e7332147bb9",
+  "files": {
+    "eval_contract.py": "6521cc00c183f1163bd806aa95d521de5dac3c5129b55e98be9ab3e8fc4f7604",
+    "eval_inputs.py": "cad025215b3bc3bc0697c2c14901c685ccdbbb9c8b56c6b77a118e134f096740",
+    "evaluate.py": "413dc010e4ba9d9b80793db231bb7239a0723bedab56e6cda0863ea9b29a19f6",
+    "journal.py": "dbc6f1c8ad8351821578baf717d1b898d363430353cf83780f973c6ba48259cc",
+    "statistics_eval.py": "1626dd149e055dce0ac79f5dbe6770508b11676cebd9f2d43913d8c558c9037f",
+    "test_eval.py": "fe50e174057ee251764d16ec993359dd78560d4319bafe8b9188a62adbdf1b87"
+  }
+}

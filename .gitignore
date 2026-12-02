@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.env
+.env.*
+*.log
+*.pt
+*.safetensors
+*.npz
+data/
+models/
+fonts/
+runs/
+release_assets/

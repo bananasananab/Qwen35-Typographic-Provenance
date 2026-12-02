@@ -1,0 +1,188 @@
+{
+  "release_tag": "v1.0.0",
+  "scope": "18 LoRA adapter checkpoints for Qwen/Qwen3.5-2B (no third-party images redistributed)",
+  "adapter_count": 18,
+  "total_bytes": 1213607544,
+  "adapters": [
+    {
+      "file": "adapter-single-C-seed20261111.pt",
+      "regime": "single",
+      "arm": "C",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "40a0159d817ab0df5ee7b15aae41f9230a3921ba4d86b6745a8264e167d88bdb",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-C-seed20261112.pt",
+      "regime": "single",
+      "arm": "C",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "c1bdb6d9652b4b04b8c054539ad47bcc10cd0591983a25b9f802634abbb90873",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-C-seed20261113.pt",
+      "regime": "single",
+      "arm": "C",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "6d3f1ea6da1628c2963411919b326591dc460d31f32625fdd9e7f5bb6ac4729a",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-T-seed20261111.pt",
+      "regime": "single",
+      "arm": "T",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "ca304b46600b5ecf7764f44e300355db25c7fa4c752b98032ce07bd9aa0a47e6",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-T-seed20261112.pt",
+      "regime": "single",
+      "arm": "T",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "5083eb2e215e420cf77a39f396e8b3c6f553d2e404f54e7971ad5459e7920d4f",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-T-seed20261113.pt",
+      "regime": "single",
+      "arm": "T",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "b3d0949b69dedfa01262e2c6885f1630693e1ba1b50219d29abc1868bd6f8632",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-N-seed20261111.pt",
+      "regime": "single",
+      "arm": "N",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "28b8f974b982184babb4ff28d73b12f00f137a5aedef8298d8869159dd95fbf4",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-N-seed20261112.pt",
+      "regime": "single",
+      "arm": "N",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "720e2c4b6f31cea3abecc69a81be6d65a76e5b186ae2e43dabf339a6f584c0ca",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-single-N-seed20261113.pt",
+      "regime": "single",
+      "arm": "N",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67418643,
+      "sha256": "ebbc52023a22138fede40fe9e86006f7a98f5cf215df837358d217268c68abe4",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-C-seed20261111.pt",
+      "regime": "five-generator",
+      "arm": "C-mix",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67424805,
+      "sha256": "356431a27344845d5a96506de050a6d0adfbc40c54939f14c9a0aea70f28b894",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-C-seed20261112.pt",
+      "regime": "five-generator",
+      "arm": "C-mix",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67424805,
+      "sha256": "ce7a429ce978c82c0e2e75ed1a3dd6a3a646c388a8576a50fa72fd3692166f58",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-C-seed20261113.pt",
+      "regime": "five-generator",
+      "arm": "C-mix",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67424805,
+      "sha256": "f70c8867e01dd0cd30388fae79b23b4cc31853b02d31dd284672b0ccc9324fc0",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-T-seed20261111.pt",
+      "regime": "five-generator",
+      "arm": "T-mix",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "f4d816d715e5a656d341eb8b6e9d860b75b0ca6c0fb6c52c367b7d9673773640",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-T-seed20261112.pt",
+      "regime": "five-generator",
+      "arm": "T-mix",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "4dccb222bea4a8247759089c64d5dd1b8a8b48bff6c579ee1c84514b62714bf2",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-T-seed20261113.pt",
+      "regime": "five-generator",
+      "arm": "T-mix",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "d8669f6df64906c30ea3e835b83a074041db633e1133880c2919dc25d0cf0de8",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-N-seed20261111.pt",
+      "regime": "five-generator",
+      "arm": "N-mix",
+      "seed": 20261111,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "bdd54e4f8e8a74aac55d44c15919f07dc5b16d1b84c0eabbd40748f4963470b6",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-N-seed20261112.pt",
+      "regime": "five-generator",
+      "arm": "N-mix",
+      "seed": 20261112,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "91e04c7e097ee68e4caebf1e0200c697183481b92c2115a3943353288e9fa81d",
+      "bit_identical_tensors_verified": true
+    },
+    {
+      "file": "adapter-mix-N-seed20261113.pt",
+      "regime": "five-generator",
+      "arm": "N-mix",
+      "seed": 20261113,
+      "tensor_count": 372,
+      "bytes": 67427557,
+      "sha256": "c2eb110536e8d7aa47fb6b3c4681bdaf68812b60a9bc87b4c30d59c64783eeb5",
+      "bit_identical_tensors_verified": true
+    }
+  ]
+}

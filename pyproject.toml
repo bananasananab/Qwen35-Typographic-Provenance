@@ -1,0 +1,18 @@
+[project]
+name = "qwen35-typographic-provenance"
+version = "1.0.0"
+description = "Code, evaluation results, and LoRA adapters for overlaid-text image provenance classification and error correction with Qwen3.5-2B"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pillow>=11.0",
+    "pyarrow>=18.0",
+    "safetensors>=0.4",
+    "scipy>=1.14",
+    "torch==2.10.0",
+    "torchvision==0.25.0",
+    "transformers>=5.4.0",
+]

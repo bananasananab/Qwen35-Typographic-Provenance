@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="438pt" height="220pt" viewBox="0 0 438 220" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-11-26T04:29:12.144091</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 220 
+L 438 220 
+L 438 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 21.540984 0 
+L 416.459016 0 
+L 416.459016 220 
+L 21.540984 220 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #ffffff"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 9.467213px; font-family: 'Arial'; text-anchor: start; fill: #146c6a" x="25.147541" y="10.819672" transform="rotate(-0 25.147541 10.819672)">a</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 8.47541px; font-family: 'Arial'; text-anchor: start; fill: #21353e" x="36.868852" y="10.819672" transform="rotate(-0 36.868852 10.819672)">Matched views rendered from one base image (448 × 448 RGB)</text>
+   </g>
+   <g id="patch_3">
+    <path d="M 27.401639 19.836066 
+L 100.434426 19.836066 
+Q 102.688525 19.836066 102.688525 22.090164 
+L 102.688525 64.467213 
+Q 102.688525 66.721311 100.434426 66.721311 
+L 27.401639 66.721311 
+Q 25.147541 66.721311 25.147541 64.467213 
+L 25.147541 22.090164 
+Q 25.147541 19.836066 27.401639 19.836066 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f4f6f8; stroke: #27596b; stroke-width: 0.901639; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 7.483607px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="63.918033" y="32.459016" transform="rotate(-0 63.918033 32.459016)">Base image</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 6.672131px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="63.918033" y="43.278689" transform="rotate(-0 63.918033 43.278689)">Fixed origin label</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 6.401639px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="63.918033" y="53.196721" transform="rotate(-0 63.918033 53.196721)">0 photo  |  1 generated</text>
+   </g>
+   <g id="line2d_1">
+    <path d="M 102.688525 43.278689 
+L 114.409836 43.278689 
+L 114.409836 18.934426 
+L 386.704918 18.934426 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 153.721311 18.934426 
+L 153.721311 23.172131 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 153.721311 25.245902 
+L 151.647541 22.811475 
+L 155.795082 22.811475 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 128.385246 25.245902 
+L 179.057377 25.245902 
+Q 181.311475 25.245902 181.311475 27.5 
+L 181.311475 64.467213 
+Q 181.311475 66.721311 179.057377 66.721311 
+L 128.385246 66.721311 
+Q 126.131148 66.721311 126.131148 64.467213 
+L 126.131148 27.5 
+Q 126.131148 25.245902 128.385246 25.245902 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #ffffff; stroke: #9fb1b9; stroke-width: 0.766393; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="153.721311" y="36.967213" transform="rotate(-0 153.721311 36.967213)">Clean</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="153.721311" y="47.786885" transform="rotate(-0 153.721311 47.786885)">No overlay</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="153.721311" y="58.606557" transform="rotate(-0 153.721311 58.606557)">Original scene</text>
+   </g>
+   <g id="line2d_3">
+    <path d="M 212.057377 18.934426 
+L 212.057377 23.172131 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 212.057377 25.245902 
+L 209.983607 22.811475 
+L 214.131148 22.811475 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 186.721311 25.245902 
+L 237.393443 25.245902 
+Q 239.647541 25.245902 239.647541 27.5 
+L 239.647541 64.467213 
+Q 239.647541 66.721311 237.393443 66.721311 
+L 186.721311 66.721311 
+Q 184.467213 66.721311 184.467213 64.467213 
+L 184.467213 27.5 
+Q 184.467213 25.245902 186.721311 25.245902 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f4f6f8; stroke: #9fb1b9; stroke-width: 0.766393; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.057377" y="36.967213" transform="rotate(-0 212.057377 36.967213)">Masked (O)</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.057377" y="47.786885" transform="rotate(-0 212.057377 47.786885)">Mean-colour box</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.057377" y="58.606557" transform="rotate(-0 212.057377 58.606557)">Layout control</text>
+   </g>
+   <g id="line2d_4">
+    <path d="M 270.393443 18.934426 
+L 270.393443 23.172131 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 270.393443 25.245902 
+L 268.319672 22.811475 
+L 272.467213 22.811475 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 245.057377 25.245902 
+L 295.729508 25.245902 
+Q 297.983607 25.245902 297.983607 27.5 
+L 297.983607 64.467213 
+Q 297.983607 66.721311 295.729508 66.721311 
+L 245.057377 66.721311 
+Q 242.803279 66.721311 242.803279 64.467213 
+L 242.803279 27.5 
+Q 242.803279 25.245902 245.057377 25.245902 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #edf4f8; stroke: #27596b; stroke-width: 0.766393; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="270.393443" y="36.967213" transform="rotate(-0 270.393443 36.967213)">Neutral (M)</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="270.393443" y="47.786885" transform="rotate(-0 270.393443 47.786885)">Matched geometry</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="270.393443" y="58.606557" transform="rotate(-0 270.393443 58.606557)">No source claim</text>
+   </g>
+   <g id="line2d_5">
+    <path d="M 328.729508 18.934426 
+L 328.729508 23.172131 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 328.729508 25.245902 
+L 326.655738 22.811475 
+L 330.803279 22.811475 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 303.393443 25.245902 
+L 354.065574 25.245902 
+Q 356.319672 25.245902 356.319672 27.5 
+L 356.319672 64.467213 
+Q 356.319672 66.721311 354.065574 66.721311 
+L 303.393443 66.721311 
+Q 301.139344 66.721311 301.139344 64.467213 
+L 301.139344 27.5 
+Q 301.139344 25.245902 303.393443 25.245902 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #edf4f8; stroke: #27596b; stroke-width: 0.766393; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="328.729508" y="36.967213" transform="rotate(-0 328.729508 36.967213)">Congruent (I)</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="328.729508" y="47.786885" transform="rotate(-0 328.729508 47.786885)">True source claim</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="328.729508" y="58.606557" transform="rotate(-0 328.729508 58.606557)">Agrees with origin</text>
+   </g>
+   <g id="line2d_6">
+    <path d="M 387.065574 18.934426 
+L 387.065574 23.172131 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.721311; stroke-linecap: square"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 387.065574 25.245902 
+L 384.991803 22.811475 
+L 389.139344 22.811475 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 361.729508 25.245902 
+L 412.401639 25.245902 
+Q 414.655738 25.245902 414.655738 27.5 
+L 414.655738 64.467213 
+Q 414.655738 66.721311 412.401639 66.721311 
+L 361.729508 66.721311 
+Q 359.47541 66.721311 359.47541 64.467213 
+L 359.47541 27.5 
+Q 359.47541 25.245902 361.729508 25.245902 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f7f1e8; stroke: #8a6534; stroke-width: 0.901639; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_18">
+    <text style="font-weight: 700; font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="387.065574" y="36.967213" transform="rotate(-0 387.065574 36.967213)">Incongruent (H)</text>
+   </g>
+   <g id="text_19">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="387.065574" y="47.786885" transform="rotate(-0 387.065574 47.786885)">False source claim</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="387.065574" y="58.606557" transform="rotate(-0 387.065574 58.606557)">Contradicts origin</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 6.311475px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="219" y="77.540984" transform="rotate(-0 219 77.540984)">Training claim formats: F1 category phrase, F2 statement   |   Held-out evaluation formats: U1 file path, U2 instruction, U4 Chinese statement</text>
+   </g>
+   <g id="line2d_7">
+    <path d="M 25.147541 85.655738 
+L 412.852459 85.655738 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #d4dce0; stroke-width: 0.631148; stroke-linecap: square"/>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 9.467213px; font-family: 'Arial'; text-anchor: start; fill: #146c6a" x="25.147541" y="98.278689" transform="rotate(-0 25.147541 98.278689)">b</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 8.47541px; font-family: 'Arial'; text-anchor: start; fill: #21353e" x="36.868852" y="98.278689" transform="rotate(-0 36.868852 98.278689)">Training groups, source-domain calibration and evaluation splits</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 27.401639 106.393443 
+L 143.713115 106.393443 
+Q 145.967213 106.393443 145.967213 108.647541 
+L 145.967213 144.713115 
+Q 145.967213 146.967213 143.713115 146.967213 
+L 27.401639 146.967213 
+Q 25.147541 146.967213 25.147541 144.713115 
+L 25.147541 108.647541 
+Q 25.147541 106.393443 27.401639 106.393443 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #edf4f8; stroke: #27596b; stroke-width: 0.856557; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_24">
+    <text style="font-weight: 700; font-size: 7.032787px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="117.213115" transform="rotate(-0 85.557377 117.213115)">Single-generator LoRA (×3 seeds)</text>
+   </g>
+   <g id="text_25">
+    <text style="font-size: 6.401639px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="128.032787" transform="rotate(-0 85.557377 128.032787)">5,000 ImageNet + 5,000 SD1.4</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 6.401639px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="138.852459" transform="rotate(-0 85.557377 138.852459)">C (clean)  ·  T (claims)  ·  N (neutral)</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 27.401639 153.278689 
+L 143.713115 153.278689 
+Q 145.967213 153.278689 145.967213 155.532787 
+L 145.967213 192.5 
+Q 145.967213 194.754098 143.713115 194.754098 
+L 27.401639 194.754098 
+Q 25.147541 194.754098 25.147541 192.5 
+L 25.147541 155.532787 
+Q 25.147541 153.278689 27.401639 153.278689 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f7f1e8; stroke: #8a6534; stroke-width: 0.856557; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_27">
+    <text style="font-weight: 700; font-size: 7.032787px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="164.098361" transform="rotate(-0 85.557377 164.098361)">Five-generator LoRA (×3 seeds)</text>
+   </g>
+   <g id="text_28">
+    <text style="font-size: 6.401639px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="174.918033" transform="rotate(-0 85.557377 174.918033)">5,000 ImageNet + 1,000 × 5 sources</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 6.131148px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="183.934426" transform="rotate(-0 85.557377 183.934426)">SD1.4, ADM, BigGAN, GLIDE, Midjourney</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 5.680328px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="85.557377" y="192.04918" transform="rotate(-0 85.557377 192.04918)">C-mix  ·  T-mix  ·  N-mix</text>
+   </g>
+   <g id="patch_16">
+    <path d="M 164.45082 106.393443 
+L 260.92623 106.393443 
+Q 263.180328 106.393443 263.180328 108.647541 
+L 263.180328 134.795082 
+Q 263.180328 137.04918 260.92623 137.04918 
+L 164.45082 137.04918 
+Q 162.196721 137.04918 162.196721 134.795082 
+L 162.196721 108.647541 
+Q 162.196721 106.393443 164.45082 106.393443 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #ffffff; stroke: #9fb1b9; stroke-width: 0.766393; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 6.762295px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="118.114754" transform="rotate(-0 212.688525 118.114754)">Unadapted Qwen3.5-2B (A0)</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 6.311475px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="128.934426" transform="rotate(-0 212.688525 128.934426)">Frozen foundation weights</text>
+   </g>
+   <g id="patch_17">
+    <path d="M 164.45082 146.065574 
+L 260.92623 146.065574 
+Q 263.180328 146.065574 263.180328 148.319672 
+L 263.180328 192.5 
+Q 263.180328 194.754098 260.92623 194.754098 
+L 164.45082 194.754098 
+Q 162.196721 194.754098 162.196721 192.5 
+L 162.196721 148.319672 
+Q 162.196721 146.065574 164.45082 146.065574 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #e8f3f1; stroke: #146c6a; stroke-width: 0.901639; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_33">
+    <text style="font-weight: 700; font-size: 7.032787px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="157.786885" transform="rotate(-0 212.688525 157.786885)">Clean source calibration</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 6.311475px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="168.606557" transform="rotate(-0 212.688525 168.606557)">ImageNet + SD1.4 validation</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="178.52459" transform="rotate(-0 212.688525 178.52459)">1,000 val / 600 fit + 400 cal</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="212.688525" y="188.442623" transform="rotate(-0 212.688525 188.442623)">800 shared six-group cal</text>
+   </g>
+   <g id="line2d_8">
+    <path d="M 145.967213 127.131148 
+L 154.081967 127.131148 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.901639; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 154.081967 127.131148 
+L 154.081967 164.098361 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.901639; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 154.081967 164.098361 
+L 158.977869 164.098361 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.901639; stroke-linecap: square"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 162.196721 164.098361 
+L 158.409836 162.02459 
+L 158.409836 166.172131 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 145.967213 175.819672 
+L 158.977869 175.819672 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #8a6534; stroke-width: 0.901639; stroke-linecap: square"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 162.196721 175.819672 
+L 158.409836 173.745902 
+L 158.409836 177.893443 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #8a6534"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 212.688525 137.04918 
+L 212.688525 142.846721 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #27596b; stroke-width: 0.901639; stroke-linecap: square"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 212.688525 146.065574 
+L 210.614754 142.278689 
+L 214.762295 142.278689 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #27596b"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 281.663934 106.393443 
+L 410.598361 106.393443 
+Q 412.852459 106.393443 412.852459 108.647541 
+L 412.852459 146.516393 
+Q 412.852459 148.770492 410.598361 148.770492 
+L 281.663934 148.770492 
+Q 279.409836 148.770492 279.409836 146.516393 
+L 279.409836 108.647541 
+Q 279.409836 106.393443 281.663934 106.393443 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f4f6f8; stroke: #27596b; stroke-width: 0.811475; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="117.213115" transform="rotate(-0 346.131148 117.213115)">SD1.4, probe and correction sets</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 6.311475px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="128.032787" transform="rotate(-0 346.131148 128.032787)">Main test: 1,000 photo + 1,500 gen</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="137.95082" transform="rotate(-0 346.131148 137.95082)">Holdout 600  |  Confirmatory new 1,500</text>
+   </g>
+   <g id="patch_22">
+    <path d="M 281.663934 154.180328 
+L 410.598361 154.180328 
+Q 412.852459 154.180328 412.852459 156.434426 
+L 412.852459 192.5 
+Q 412.852459 194.754098 410.598361 194.754098 
+L 281.663934 194.754098 
+Q 279.409836 194.754098 279.409836 192.5 
+L 279.409836 156.434426 
+Q 279.409836 154.180328 281.663934 154.180328 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #f4f6f8; stroke: #8a6534; stroke-width: 0.811475; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 6.942623px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="165" transform="rotate(-0 346.131148 165)">Cross-source six-group sets</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 6.311475px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="175.819672" transform="rotate(-0 346.131148 175.819672)">VQDM (1,000) &amp; Wukong (1,000)</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 6.221311px; font-family: 'Arial'; text-anchor: middle; fill: #21353e" x="346.131148" y="185.737705" transform="rotate(-0 346.131148 185.737705)">B-Free: 500 triplets (457 unexposed)</text>
+   </g>
+   <g id="line2d_13">
+    <path d="M 263.180328 170.409836 
+L 271.295082 170.409836 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #146c6a; stroke-width: 0.946721; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 271.295082 128.032787 
+L 271.295082 174.918033 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #146c6a; stroke-width: 0.946721; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 271.295082 128.032787 
+L 276.190984 128.032787 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #146c6a; stroke-width: 0.946721; stroke-linecap: square"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 279.409836 128.032787 
+L 275.622951 125.959016 
+L 275.622951 130.106557 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #146c6a"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 271.295082 174.918033 
+L 276.190984 174.918033 
+" clip-path="url(#p9623ea3792)" style="fill: none; stroke: #146c6a; stroke-width: 0.946721; stroke-linecap: square"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 279.409836 174.918033 
+L 275.622951 172.844262 
+L 275.622951 176.991803 
+z
+" clip-path="url(#p9623ea3792)" style="fill: #146c6a"/>
+   </g>
+   <g id="text_43">
+    <text style="font-size: 6.040984px; font-family: 'Arial'; text-anchor: start; fill: #21353e" x="25.147541" y="205.57377" transform="rotate(-0 25.147541 205.57377)">LoRA: 10,000 images and 1,250 steps per seed. Text views share box geometry, font, 0.06 side size, 0.95 opacity and contrast colour.</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 6.040984px; font-family: 'Arial'; text-anchor: start; fill: #21353e" x="25.147541" y="215.491803" transform="rotate(-0 25.147541 215.491803)">Main generated: 500 each SD1.4, ADM and BigGAN. B-Free triplets: RAISE photograph, FLUX and SD3.5.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9623ea3792">
+   <rect x="21.540984" y="0" width="394.918033" height="220"/>
+  </clipPath>
+ </defs>
+</svg>
