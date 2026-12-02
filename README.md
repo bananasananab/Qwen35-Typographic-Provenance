@@ -1,3 +1,5 @@
+**Language:** **English** | [简体中文](README.zh-CN.md)
+
 # Image Provenance Classification and Error Correction with Qwen3.5-2B in the Presence of Overlaid Text
 
 **Author:** JI Chenhao
@@ -27,6 +29,7 @@ Using **Qwen3.5-2B** with matched clean, masked (`O`), neutral-text (`M`), congr
 ```text
 .
 ├── README.md
+├── README.zh-CN.md
 ├── LICENSE
 ├── DATA_NOTICE.md
 ├── pyproject.toml
