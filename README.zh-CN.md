@@ -2,7 +2,7 @@
 
 # 叠加文字场景下基于 Qwen3.5-2B 的图像来源分类与纠错
 
-**作者：** JI Chenhao
+**作者：** 纪宸镐
 
 本仓库提供论文 *"Image Provenance Classification and Error Correction with Qwen3.5-2B in the Presence of Overlaid Text"* 的实验代码、结构化评估结果、脱敏划分清单、上游数据集本地重建与校验工具、论文图表复现脚本及已训练的 LoRA 适配器权重。
 
