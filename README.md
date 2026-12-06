@@ -14,13 +14,13 @@ Vision-language models used as binary image provenance classifiers (real photogr
 
 Using **Qwen3.5-2B** with matched clean, masked (`O`), neutral-text (`M`), congruent-claim (`I`), and incongruent-claim (`H`) views of fixed base images, this study evaluates:
 
-1. **Typographic vulnerability (RQ1):** Reversing a source claim flips unadapted Qwen3.5-2B (`A0`) from correct to incorrect on **3,043 / 4,500** pairs (73.63% of photographs, 55.60% of SD1.4 images), raising photograph FPR by +50.00 percentage points relative to matched neutral text.
-2. **Claim-aware LoRA adaptation (RQ2):** Training with source claims (`T`) reduces the neutral-to-incongruent BER penalty relative to matched neutral-text augmentation (`N`) by **4.96 points** on the main test set and **5.23 points** `[4.59, 5.86]` on 1,500 confirmatory new images. Extending training to a five-generator mixture (`C-mix`, `T-mix`, `N-mix`) widens the contrast by **+4.58 points** on unseen VQDM and Wukong images (where single-generator models fail the VQDM clean check), while narrowing it by **−2.59 points** on 457 B-Free scenes where ImageNet-calibrated adapters flag most camera-native RAISE photographs.
-3. **Linear readouts vs. causal interventions (RQ3):** Image source (`S`), claim direction (`A`), and claim–image conflict (`Q`) are linearly decodable from intermediate hidden states (layers 8 and 16; held-out format conflict AUROC up to 0.9336 at layer 16). Prespecified interventions on the assertion readout (layer 8) and conflict readout (±14σ, ±16σ at layer 16) do not measurably shift the native score, whereas replacing the full hidden state does.
-4. **Training-free error correction (RQ4):**
-   - **External answer selection:** Combining native output and a layer 8 source head by confidence lowers BER on the 1,500 new images from **11.592%** to **8.525%**; adding the layer 16 conflict readout and its assertion interaction reduces BER further to **8.303%** (`−0.231` points, 95% CI `[−0.356, −0.108]`).
-   - **Text removal (`E` / `E0`):** PP-OCRv5 + Big-LaMa inpainting achieves the lowest BER under incongruent claims (**2.89%** vs. **6.21%** for `T`) at ~4.1× runtime; under a 50% selective removal budget, ranking by native uncertainty (**4.16%** BER) outperforms conflict-readout ranking (**12.54%** BER, +8.38 points `[7.41, 9.39]`).
-   - **Two-turn describe-then-classify prompting (`P`):** Produces no reliable gain after threshold recalibration.
+1. **Typographic vulnerability (RQ1).** Reversing a congruent claim made `A0` change a correct decision into an error on **3,043 of 4,500 image–format pairs** (2,209/3,000 photograph pairs, 73.63%, and 834/1,500 SD1.4 pairs, 55.60%). In a separate comparison, replacing matched neutral text with an incongruent claim raised photograph FPR from 40.67% to 90.67% (+50.00 percentage points).
+2. **Claim-aware LoRA adaptation (RQ2).** The BER increase from neutral to incongruent text was smaller with claim training (`T`) than with neutral-text training (`N`), by **4.96 percentage points** on the main-test photographs and SD1.4 images and **5.23 points** on the 1,500 new images (95% CI [4.59, 5.86]). On pooled unseen VQDM and Wukong test sets, this contrast was 6.19 points with single-generator training and 10.77 with five-generator training (change **+4.58**). The single-generator models failed the VQDM clean check. On the 457 primary B-Free scenes, the contrast went from 3.40 to 0.81 points (change **−2.59**). The ImageNet-calibrated adapters flagged most RAISE photographs as generated.
+3. **Linear readouts and causal interventions (RQ3).** Image source and claim direction were linearly decodable at layer 8. For the clean-trained adapter (`C`), mean conflict AUROC across held-out formats was 0.6814 at layer 8 and 0.9336 at layer 16. Prespecified interventions on the layer 8 assertion direction and the layer 16 conflict direction (±14σ and ±16σ) produced no measurable native-score shift on the primary endpoints. Replacing the whole hidden state at the tested position changed decisions.
+4. **Error correction without retraining the provenance model (RQ4)**
+   - **External answer selection.** On 1,500 new images (six claim views per image, three `C` seeds), native BER was **11.592%**. Selecting between the native answer and the layer 8 source head using their confidence margins (`B`) gave **8.525%** BER. With the assertion readout (`BA`), BER was **8.533%**. Adding the layer 16 conflict readout and its interaction with the assertion readout (`full`) gave **8.303%**. The prespecified BER difference (`full − BA`) was **−0.231 percentage points** (95% CI [−0.356, −0.108]). The descriptive difference (`full − B`) was **−0.222 percentage points** (95% CI [−0.364, −0.075]).
+   - **Text removal.** On incongruent main-test photographs and SD1.4 images, BER was 15.82% for untreated `C`, **2.89%** for `C` with PP-OCRv5 and Big-LaMa inpainting (`E`), 4.38% for `C` with mean-colour filling (`E0`), and **6.21%** for untreated `T`. Full inpainting took 4.1× the native runtime (median 56.32 vs. 13.69 seconds for 256 inputs). Sending half the incongruent views for inpainting (2,250/4,500 per `C` seed) gave **4.16%** BER under native-uncertainty ranking and **12.54%** under conflict ranking (conflict minus uncertainty **+8.38 percentage points**, 95% CI [7.41, 9.39]).
+   - **Two-turn prompting (`P`).** On incongruent U2 views of 128 main-test images, describing the image first gave `A0` a BER difference of −3.91 percentage points relative to single-turn prompting after each procedure was recalibrated (95% CI [−10.16, 2.34]).
 
 ---
 
@@ -58,7 +58,7 @@ Using **Qwen3.5-2B** with matched clean, masked (`O`), neutral-text (`M`), congr
     └── error_correction/            # Sections 6.1–6.7 (Tables 7–13, E2) & compact per-view predictions (.csv.gz)
 ```
 
-> **Figure Scope Note:** `figures/` includes the pure-vector schematics (**Figures 1–2**) and all data-driven plots (**Figures 4–7**, reproducible via `src/figures/build_plots.py`). **Figure 3** (Section 4.4 OCR/mean-colour visual examples) and **Figure A1** (Appendix A overlay examples) contain third-party ImageNet/SD1.4 photographs and are therefore intentionally omitted from the public repository; please refer to the dissertation text for those visual illustrations.
+> **Figure Scope Note:** `figures/` includes the pure-vector schematics (**Figures 1–2**) and all data-driven plots (**Figures 4–7**, reproducible via `src/figures/build_plots.py`). **Figure 3** (Section 4.4 OCR/mean-colour visual examples) and **Figure A1** (Appendix A overlay examples) contain third-party ImageNet photographs and SD1.4 generated images and are therefore intentionally omitted from the public repository; please refer to the dissertation text for those visual illustrations.
 
 ---
 
@@ -86,7 +86,7 @@ Using **Qwen3.5-2B** with matched clean, masked (`O`), neutral-text (`M`), congr
 Requires Python 3.12 with `numpy` and `matplotlib` (no GPU or base-model download needed for verification and plotting):
 
 ```bash
-# 1. Verify 34 headline metrics (Secs 5.2, 5.5, 6.3, 6.4, 6.6; Tables 6, 7, 8, 11, F2, G2)
+# 1. Verify 34 headline metrics (Secs 5.2, 5.4, 5.5, 6.2–6.4 and 6.6; Tables 6, 7, 8, 11, F2, G2)
 #    and exact row counts of all 10 Table 1 & Table 2 split manifests
 python scripts/verify_results.py
 
@@ -98,7 +98,7 @@ python src/figures/build_plots.py
 
 ## Reconstructing Base Datasets (No Third-Party Images Redistributed)
 
-To respect upstream copyright and access terms for ImageNet photographs (via GenImage) and RAISE photographs (via B-Free), raw images are **not** re-hosted in this repository or its Releases (see `DATA_NOTICE.md`). Instead, `results/manifests/*.jsonl.gz` specifies all **27,900 unique 448×448 base images** across the 10 splits in Tables 1 and 2:
+To respect upstream copyright and access terms for ImageNet photographs (via GenImage) and RAISE photographs (via B-Free), raw images are **not** re-hosted in this repository or its Releases (see `DATA_NOTICE.md`). Instead, `results/manifests/*.jsonl.gz` specifies all **33,900 manifest rows for 27,900 distinct 448×448 base images** across the 10 splits in Tables 1 and 2:
 
 | Manifest (`results/manifests/`) | Dissertation Split | Rows | Composition |
 |---|---|---:|---|
@@ -108,12 +108,12 @@ To respect upstream copyright and access terms for ImageNet photographs (via Gen
 | `t1_supplementary_clean.jsonl.gz` | Table 1: Supplementary clean test | 4,000 | 2,000 photos + 1,000 ADM + 1,000 BigGAN |
 | `t1_intervention_holdout.jsonl.gz` | Table 1: Intervention holdout | 600 | 300 photos + 300 SD1.4 |
 | `t1_new_image_set.jsonl.gz` | Table 1: Confirmatory new image set | 1,500 | 1,000 photos + 500 SD1.4 |
-| `t2_train_mix.jsonl.gz` | Table 2: Five-generator training | 10,000 | 5,000 photos + 1,000 SD1.4 (shared with `t1_train`) + 1,000 each ADM, BigGAN, GLIDE, Midjourney |
+| `t2_train_mix.jsonl.gz` | Table 2: Five-generator training | 10,000 | Shares all 5,000 photographs and 1,000 SD1.4 images with `t1_train`. Adds 1,000 images each from ADM, BigGAN, GLIDE and Midjourney. |
 | `t2_calibration_800.jsonl.gz` | Table 2: Shared source calibration | 800 | 400 photos + 400 SD1.4 |
 | `t2_vqdm_wukong_2000.jsonl.gz` | Table 2: Unseen GenImage evaluation | 2,000 | 500 photos + 500 VQDM, 500 photos + 500 Wukong |
 | `t2_bfree_500_scenes.jsonl.gz` | Table 2: B-Free external evaluation | 1,500 | 500 RAISE photos + 500 FLUX + 500 SD3.5 (`historical_scene: false` marks the 457 primary scenes; `true` marks the 43 scenes) |
 
-After obtaining official upstream downloads of `nebula/GenImage-arrow` (pinned to full commit **`3f4b9f921a673be09a93b335ed728cea0c6ecf33`**) and B-Free under their respective licenses, reconstruct and SHA-256-verify all 10 splits locally (`prepare-genimage` and `prepare-bfree` verify both `original_sha256` and preprocessed PNG/RGB digests before writing and exit non-zero on any missing row or mismatch; the chained `verify` command independently re-checks the materialized local files against preprocessed SHA-256 with canonical RGB pixel fallback):
+After obtaining the `nebula/GenImage-arrow` repackaging (revision `3f4b9f921a673be09a93b335ed728cea0c6ecf33`) and the B-Free archives under their respective terms, run the commands below. Each preparation command verifies the source SHA-256 and processed PNG digest for each image before writing it, with a canonical RGB fallback where the manifest provides one. Missing or mismatched rows produce a nonzero exit status. Successfully verified images may already have been written. The final `verify` command checks the materialized files.
 
 ```bash
 python scripts/prepare_datasets.py prepare-genimage --arrow-dir /path/to/GenImage-arrow --out-dir data \
@@ -150,14 +150,14 @@ Running Qwen3.5-2B model inference or LoRA adaptation requires a CUDA GPU (exper
 1. **Directly runnable offline from this repository (CPU only):**
    - `scripts/verify_results.py` (verifies 34 dissertation headline metrics and all 10 split manifest row counts),
    - `src/figures/build_plots.py` (reproduces Figures 4–7 from `results/`),
-   - `scripts/prepare_datasets.py` (reconstructs & SHA-256-verifies all 27,900 base images into `./data/` from official upstream downloads),
+   - `scripts/prepare_datasets.py` (reconstructs & SHA-256-verifies all 27,900 base images into `./data/` from locally obtained upstream files),
    - `src/six_group_evaluation/tn_mix_train/run.py stage-train --verify-manifest-only` (verifies `code-index.json`, `results/manifests/t2_train_mix.jsonl.gz`, and all three deterministic training schedules).
 2. **Directly runnable once `./models/Qwen3.5-2B`, `./fonts/`, and reconstructed `./data/` are placed locally:**
    - Single-generator package check, runtime fingerprint, LoRA adaptation, and clean scoring (`src/core/verify-package.py`, `src/core/fingerprint.py`, `src/core/train.py`, `src/core/score.py`, reading `src/core/model-hashes.json`, `src/core/package-manifest.json`, and `results/manifests/t1_{train,val}.jsonl.gz` with `--data-root data`),
    - Five-generator mixture input staging (`src/six_group_evaluation/tn_mix_train/run.py stage-train --data-root data`),
-   - L8 source head fitting & calibration (`src/source_head/fit-stage.py`, reading extracted readout caches; `--freeze-json` is optional).
-3. **Staged multi-phase & audit-governed runners (require upstream feature caches, stage configs, or user-generated receipts):**
-   - `readout_run.py`, `causal_run.py`, `conflict_probe`, `conflict_intervention`, `answer_selection`, `new_image_eval`, `text_removal_and_prompting`, `c_mix_train`, `ctn_alignment`, and `a0_clean_baseline` (for `score_a0_clean.py`, pass `--plan` and `--deadline-hours`). Internal pre-execution audit receipts and host-specific GPU leases from the original runs are not redistributed; users supply their own stage configs and intermediate caches when re-running these pipelines end-to-end.
+   - L8 source head fitting and calibration also require extracted feature caches and their inventory (`src/source_head/fit-stage.py`, reading extracted readout caches; `--freeze-json` is optional).
+3. **Multi-stage experiments requiring intermediate files and configuration**
+   - The readout, intervention, answer-selection, new-image, text-removal and six-group evaluation scripts use intermediate files from earlier stages. Supply the required local configuration and feature caches when running these experiments. For `score_a0_clean.py`, `--plan` selects the alignment plan and `--deadline-hours` sets the time limit.
 
 Every primary module exposes a CLI `--help` entrypoint from the repository root:
 
